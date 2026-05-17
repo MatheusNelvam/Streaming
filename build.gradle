@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'br.ufpb.streaming'
+version = '1.0'
+sourceCompatibility = '11'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Sem dependências externas por enquanto
+}
+
+application {
+    mainClass = 'br.ufpb.streaming.app.Main'
+}
+
+tasks.named('run') {
+    standardInput = System.in
+}

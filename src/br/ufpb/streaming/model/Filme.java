@@ -20,6 +20,6 @@ public class Filme extends Conteudo implements Reproduzivel{
 
     @Override
     public void reproduzir() {
-        System.out.println("Reproduzindo o filme" + getTitulo());
+        System.out.println("Reproduzindo o filme: " + getTitulo());
     }
 }
